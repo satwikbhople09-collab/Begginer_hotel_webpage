@@ -1,0 +1,43 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-size: large;
+    background-color: #071A28;
+    color: aliceblue;
+    font-family: 'Courier New', 'Courier', 'monospace';
+}
+.landingpage {
+    background-image: url("https://cdn.codechef.com/download/Contest+images/ANTEST/landing+page.jpg");
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.heading {
+    background-color: transparent;
+    text-align: center;
+    padding: 10px;
+    color: white;
+    padding-bottom: 150px;
+    font-size: 80px;
+    font-family:Times;
+}
+
+.quote {
+    text-align: right;
+    font-size: 60px;
+    font-family: cursive;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-right: 20px;
+    color: white;
+    background-color: transparent;
+}
+
+.headingPara {
+    background-color: transparent;
+    color: white;
+    padding-top: 30px;
+    text-align: right;
+    margin-left: 30%;
+    padding-right: 20px;
+}
